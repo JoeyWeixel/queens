@@ -115,7 +115,8 @@ const Game = () => {
     const [dragStatus, setDragStatus] = useState<DragStatus>("None");
     const [isWin, setIsWin] = useState(false);
     const [time, setTime] = useState(0);
-    const timerRef = useRef<NodeJS.Timeout | null>(null);
+    const timerRef = useRef<number | null>(null);
+
 
     useEffect(() => {
         const handleMouseUp = () => {
